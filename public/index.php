@@ -27,10 +27,10 @@ $host = htmlspecialchars(gethostname() ?: 'desconocido', ENT_QUOTES, 'UTF-8');
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>nixos-produccion</title>
+  <title>nixprod-lab</title>
 </head>
 <body>
-  <h1>nixos-produccion</h1>
+  <h1>nixprod-lab</h1>
   <p>Servido por PHP-FPM dentro del contenedor <code><?= $host ?></code>.</p>
   <p>La API de notas está en <code>/api/notes</code>.</p>
 </body>
